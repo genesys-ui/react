@@ -38,7 +38,6 @@ import {
   ButtonContainer,
   type ButtonContainerProps,
 } from './components/ButtonContainer';
-import { Resolve } from '../../typeFunctions';
 
 export interface ButtonProps
   extends IDataAttrs,
@@ -65,10 +64,7 @@ export interface ButtonProps
   iconPosition?: TButtonIconPosition;
 }
 
-export const InternalButton = React.forwardRef<
-  HTMLButtonElement,
-  Resolve<ButtonProps>
->(
+export const InternalButton = React.forwardRef<HTMLButtonElement, ButtonProps>(
   (
     {
       'aria-label': ariaLabel,
