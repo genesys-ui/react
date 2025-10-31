@@ -40,8 +40,8 @@ export const StoryChildren = () => {
     <>
       <AppMenu.Header
         logoAlt="Devo Logo"
-        logo="../../../../../.storybook/assets/images/devo-logo-dark.svg"
-        collapsedLogo="../../../../../.storybook/assets/images/devo-logo-symbol-dark.svg"
+        logo={`../../../../../.storybook/assets/images/devo-logo${theme.meta.scheme === 'light' ? '-dark' : ''}.svg`}
+        collapsedLogo={`../../../../../.storybook/assets/images/devo-logo-symbol${theme.meta.scheme === 'light' ? '-dark' : ''}.svg`}
       />
       <AppMenu.Body>
         {appMenuData.map((menuItem, idx) => {
